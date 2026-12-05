@@ -21,7 +21,7 @@ Static website for EmpowerEd, a not-for-profit teaching children and teens (ages
 
 Import this repository as a new Vercel project with the **Other** framework preset and no build command.
 
-The address `https://empowered-website.vercel.app` is used in canonical tags, social tags, structured data, `sitemap.xml` and `robots.txt`. Replace it everywhere if your address is different.
+The address `https://empowered-website-hazel.vercel.app` is used in canonical tags, social tags, structured data, `sitemap.xml` and `robots.txt`. Replace it everywhere if your address is different.
 
 ## Before launch
 
