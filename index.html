@@ -4,221 +4,171 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
-<title>EmpowerEd | Licensed Toddler Daycare in NE Calgary, Alberta</title>
-<meta name="description" content="Not-for-profit, licensed toddler daycare in NE Calgary for ages 19 months to 3 years. Play-based early childhood education built on Alberta's Flight framework. Join the waitlist.">
+<title>EmpowerEd | Programs for Children and Teens with Disabilities in [City], Ontario</title>
+<meta name="description" content="Not-for-profit programs for children and teens with disabilities in [City], Ontario: tutoring, life and safety skills, social groups and family support.">
 <link rel="canonical" href="https://empowered-website.vercel.app/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="EmpowerEd Community Initiative">
-<meta property="og:title" content="EmpowerEd | Licensed Toddler Daycare in NE Calgary, Alberta">
-<meta property="og:description" content="Not-for-profit, licensed toddler daycare in NE Calgary for ages 19 months to 3 years. Play-based early childhood education built on Alberta's Flight framework. Join the waitlist.">
+<meta property="og:title" content="EmpowerEd | Programs for Children and Teens with Disabilities in [City], Ontario">
+<meta property="og:description" content="Not-for-profit programs for children and teens with disabilities in [City], Ontario: tutoring, life and safety skills, social groups and family support.">
 <meta property="og:url" content="https://empowered-website.vercel.app/">
 <meta property="og:image" content="https://empowered-website.vercel.app/images/hero.jpg">
 <meta property="og:locale" content="en_CA">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="geo.region" content="CA-AB">
-<meta name="geo.placename" content="Calgary">
+<meta name="geo.region" content="CA-ON">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ChildCare", "@id": "https://empowered-website.vercel.app/#org", "name": "EmpowerEd Community Initiative", "alternateName": "EmpowerEd", "url": "https://empowered-website.vercel.app/", "image": "https://empowered-website.vercel.app/images/hero.jpg", "description": "Not-for-profit, licensed, play-based toddler daycare in NE Calgary for children 19 months to 3 years, built on Alberta's Flight early learning framework.", "address": {"@type": "PostalAddress", "addressLocality": "Calgary", "addressRegion": "AB", "addressCountry": "CA"}, "areaServed": {"@type": "City", "name": "Calgary"}, "nonprofitStatus": "Nonprofit"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["EducationalOrganization", "NGO"], "name": "EmpowerEd Community Initiative", "alternateName": "EmpowerEd", "url": "https://empowered-website.vercel.app/", "image": "https://empowered-website.vercel.app/images/hero.jpg", "nonprofitStatus": "Nonprofit", "description": "Not-for-profit teaching children and teens with disabilities in Ontario: tutoring, life and safety skills, social and recreation groups, and family navigation.", "address": {"@type": "PostalAddress", "addressRegion": "ON", "addressCountry": "CA"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;family=Nunito+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Fredoka:wght@500;600&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#F4F8FC}
-a{color:#1D3F6E}a:hover{color:#122A4B}
-h1,h2,h3{font-family:'Fredoka',sans-serif;font-weight:600}
-label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:15px}
-input,select,textarea{font:inherit;font-weight:400;font-size:16px;padding:13px 14px;border:2px solid #C9DCEC;border-radius:14px;background:#FFFFFF;color:#1B2A3D}
-input:focus,select:focus,textarea:focus{outline:3px solid #F7C548;border-color:#1D3F6E}
+/* VOICE warm, plain, respectful | IDEA paper-cut collage, layered cards | PICTURE editorial collage illustrations
+   COLOUR navy #1D3F6E, sunflower #F7C548, sky #DCEEFA, coral #C2553A (text-safe) | TYPE Fredoka headings, Atkinson Hyperlegible body */
+:root{--navy:#1D3F6E;--navy2:#122A4B;--sun:#F7C548;--sunl:#FFF1C7;--sky:#DCEEFA;--sky2:#BFDDF3;--coral:#B8492F;--ink:#16243A;--muted:#3D4C61;--bg:#F7F9FC;--card:#FFFFFF;--line:#D6E2EE}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 'Atkinson Hyperlegible',Verdana,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Fredoka','Atkinson Hyperlegible',sans-serif;font-weight:600;color:var(--navy);line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,60px);margin:0}
+h2{font-size:clamp(30px,3.6vw,42px);margin:0 0 12px}
+h3{font-size:24px;margin:0 0 8px}
+p{margin:0 0 14px}
+a{color:var(--navy);text-underline-offset:3px}
+a:hover{color:var(--navy2)}
+:focus-visible{outline:4px solid var(--sun);outline-offset:3px;border-radius:6px;box-shadow:0 0 0 7px var(--navy)}
+.skip{position:absolute;left:12px;top:-60px;background:var(--navy);color:#fff;padding:12px 18px;border-radius:10px;z-index:9;font-weight:700}
+.skip:focus{top:12px;color:#fff}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.band{padding-block:clamp(48px,6vw,88px)}
+.btn{display:inline-flex;align-items:center;min-height:52px;text-decoration:none;background:var(--navy);color:#fff;padding:14px 28px;border-radius:999px;font-weight:700;font-size:18px;border:2px solid var(--navy)}
+.btn:hover{background:var(--navy2);color:#fff}
+.btn.alt{background:#fff;color:var(--navy)}
+.btn.sun{background:var(--sun);border-color:var(--sun);color:var(--navy2)}
+.eyebrow{display:inline-block;background:#fff;color:var(--navy);font-weight:700;padding:6px 14px;border-radius:999px;font-size:15px;margin-bottom:14px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.card{background:var(--card);border-radius:24px;padding:26px;box-shadow:0 1px 0 var(--line),0 10px 24px rgba(29,63,110,.06)}
+.paper{border-radius:28px;border:8px solid #fff;box-shadow:0 14px 30px rgba(29,63,110,.14);width:100%;object-fit:cover;display:block}
+.split{display:flex;flex-wrap:wrap;gap:44px;align-items:center}
+.split>*{flex:1 1 440px}
+.prose{max-width:820px}
+.prose h2{margin-top:40px}
+.prose ul,.prose ol{padding-left:24px;margin:0 0 16px}.prose li{margin-bottom:8px}
+.note{background:var(--sunl);border-radius:18px;padding:16px 20px;margin:16px 0}
+.scroll{overflow-x:auto;border-radius:20px}
+table.t{width:100%;min-width:640px;border-collapse:collapse;background:#fff;font-size:17px}
+table.t th,table.t td{text-align:left;vertical-align:top;padding:14px 16px;border-bottom:1px solid var(--line)}
+table.t thead th{background:var(--navy);color:#fff}
+label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:17px}
+input,select,textarea{font:inherit;font-weight:400;padding:13px 14px;border:2px solid #9DB6CD;border-radius:12px;background:#fff;color:var(--ink);min-height:50px}
+fieldset{border:2px solid var(--line);border-radius:14px;padding:12px 16px 16px;margin:0}
+legend{font-weight:700;padding:0 6px}
+.check{flex-direction:row;align-items:flex-start;gap:10px;font-weight:400}
+.check input{min-height:0;width:22px;height:22px;margin-top:3px;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
-<style>#thanks[hidden],form[hidden]{display:none!important}img{max-width:100%}</style>
 </head>
 <body>
-<div style="font-family: 'Nunito Sans', sans-serif; color: #1B2A3D; background: #F4F8FC; min-height: 100vh">
-
-<div style="background: #1D3F6E; color: #FFFFFF; text-align: center; padding: 10px 16px; font-weight: 700; font-size: 15px">Licensed in Alberta · <a href="index.html#inquire" style="color: #F7C548">Join the waitlist today</a></div>
-
-<header style="background: #F4F8FC">
-<div style="max-width: 1200px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<a href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none" aria-label="EmpowerEd home">
-<svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#F7C548"></circle><circle cx="22" cy="18" r="7" fill="#1D3F6E"></circle><path d="M22 25v10" stroke="#1D3F6E" stroke-width="3" stroke-linecap="round"></path><path d="M22 31c3-1 6-4 6-7-3 0-6 3-6 7z M22 31c-3-1-6-4-6-7 3 0 6 3 6 7z" fill="#1D3F6E"></path></svg>
-<span style="font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: 28px; color: #1D3F6E">Empower<span style="color: #D9682F">Ed</span></span>
+<a class="skip" href="#main">Skip to main content</a>
+<header style="background:#fff;border-bottom:1px solid var(--line)">
+<div class="wrap" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;padding-top:16px;padding-bottom:16px">
+<a href="index.html" style="display:flex;align-items:center;gap:10px;text-decoration:none" aria-label="EmpowerEd home">
+<svg width="46" height="46" viewBox="0 0 46 46" aria-hidden="true"><rect x="3" y="7" width="34" height="34" rx="9" fill="#BFDDF3" transform="rotate(-8 20 24)"/><rect x="9" y="5" width="34" height="34" rx="9" fill="#F7C548" transform="rotate(6 26 22)"/><circle cx="26" cy="17" r="5" fill="#1D3F6E"/><path d="M17 33c2-6 6-9 9-9s7 3 9 9" fill="none" stroke="#1D3F6E" stroke-width="3.5" stroke-linecap="round"/></svg>
+<span style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:27px;color:#1D3F6E">Empower<span style="color:#B8492F">Ed</span></span>
 </a>
-<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 22px; font-weight: 700; font-size: 15px">
-<a href="roots.html" style="text-decoration: none">The Roots</a>
-<a href="index.html#standards" style="text-decoration: none">Our Standards</a>
-<a href="toddler-daycare-calgary.html" style="text-decoration: none">Parent Guide</a>
-<a href="index.html#fees" style="text-decoration: none">Enrolment &amp; Fees</a>
-<a href="careers.html" style="text-decoration: none">Careers</a>
-<a href="index.html#inquire" style="text-decoration: none; background: #F7C548; color: #1D3F6E; padding: 12px 22px; border-radius: 999px">Inquire Now</a>
+<nav aria-label="Main" style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;font-weight:700;font-size:17px">
+<a href="about.html" style="text-decoration:none">About</a>
+<a href="programs.html" style="text-decoration:none">Programs</a>
+<a href="families.html" style="text-decoration:none">Families</a>
+<a href="get-involved.html" style="text-decoration:none">Get Involved</a>
+<a href="contact.html" style="text-decoration:none">Contact</a>
+<a class="btn sun" href="contact.html" style="min-height:46px;padding:10px 22px;font-size:16px">Get Support</a>
 </nav>
 </div>
 </header>
-
-<section style="background: #DCEEFA; position: relative; overflow: hidden">
-<svg width="220" height="90" viewBox="0 0 220 90" aria-hidden="true" style="position: absolute; top: 40px; left: 4%"><ellipse cx="70" cy="55" rx="60" ry="30" fill="#FFFFFF"></ellipse><ellipse cx="130" cy="45" rx="55" ry="38" fill="#FFFFFF"></ellipse><ellipse cx="175" cy="60" rx="40" ry="25" fill="#FFFFFF"></ellipse></svg>
-<svg width="120" height="120" viewBox="0 0 120 120" aria-hidden="true" style="position: absolute; top: 30px; right: 6%"><circle cx="60" cy="60" r="34" fill="#F7C548"></circle><g stroke="#F7C548" stroke-width="6" stroke-linecap="round"><path d="M60 6v12"></path><path d="M60 102v12"></path><path d="M6 60h12"></path><path d="M102 60h12"></path><path d="M22 22l8 8"></path><path d="M90 90l8 8"></path><path d="M98 22l-8 8"></path><path d="M30 90l-8 8"></path></g></svg>
-<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px 120px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center; position: relative">
-<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
-<p style="margin: 0; display: inline-flex; align-self: flex-start; background: #FFFFFF; color: #1D3F6E; font-weight: 800; padding: 8px 16px; border-radius: 999px; font-size: 14px">Toddler care in NE Calgary · 19 months to 3 years</p>
-<h1 style="margin: 0; font-size: 72px; line-height: 1; color: #1D3F6E">Big skies.<br>Strong roots.<br><span style="color: #D9682F">Little explorers.</span></h1>
-<p style="margin: 0; font-size: 20px; line-height: 1.55; max-width: 520px">A play-based toddler program built on Alberta's Flight framework and Canada's early years health guidelines, run by certified educators in small, caring groups.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 14px; padding-top: 6px">
-<a href="#inquire" style="text-decoration: none; background: #1D3F6E; color: #FFFFFF; padding: 17px 30px; border-radius: 999px; font-weight: 800; font-size: 17px">Send an Inquiry</a>
-<a href="roots.html" style="text-decoration: none; background: #FFFFFF; color: #1D3F6E; padding: 17px 30px; border-radius: 999px; font-weight: 800; font-size: 17px">Explore The Roots</a>
+<main id="main">
+<section style="background:var(--sky)">
+<div class="wrap band split">
+<div>
+<p class="eyebrow">Welcome to EmpowerEd</p>
+<h1>Learning that fits. A community that includes.</h1>
+<p style="font-size:21px;margin-top:18px">EmpowerEd helps children and teens with disabilities learn, grow in independence and belong, through teaching that fits each learner and support that walks alongside their families.</p>
+<p style="font-weight:700">Every child deserves to be understood, included and taught in the way they learn best.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:8px"><a class="btn" href="contact.html">Get Support</a><a class="btn alt" href="programs.html">Explore Our Programs</a></div>
 </div>
-</div>
-<div style="flex: 1 1 440px; min-width: 0; position: relative">
-<img src="images/hero.jpg" alt="Storybook illustration of toddlers playing with blocks, water and books beside a smiling educator" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 48% 52% 44% 56% / 56% 44% 56% 44%; border: 10px solid #FFFFFF; box-sizing: border-box; display: block">
-</div>
-</div>
-<svg viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; bottom: 0; left: 0; width: 100%; height: 70px; display: block"><path d="M0 40 C 240 90, 480 0, 720 30 S 1200 80, 1440 30 L1440 80 L0 80 Z" fill="#F4F8FC"></path></svg>
-</section>
-
-<section aria-label="At a glance" style="max-width: 1200px; margin: 0 auto; padding: 24px 24px 0">
-<div style="display: flex; flex-wrap: wrap; gap: 16px">
-<div style="flex: 1 1 200px; background: #FFFFFF; border-radius: 22px; padding: 22px; display: flex; gap: 14px; align-items: center"><span style="font-family: 'Fredoka', sans-serif; font-size: 40px; font-weight: 700; color: #1D3F6E">1:6</span><span style="line-height: 1.35">educator for every 6 toddlers</span></div>
-<div style="flex: 1 1 200px; background: #FFFFFF; border-radius: 22px; padding: 22px; display: flex; gap: 14px; align-items: center"><span style="font-family: 'Fredoka', sans-serif; font-size: 40px; font-weight: 700; color: #1D3F6E">12</span><span style="line-height: 1.35">children at most per group</span></div>
-<div style="flex: 1 1 200px; background: #FFFFFF; border-radius: 22px; padding: 22px; display: flex; gap: 14px; align-items: center"><span style="font-family: 'Fredoka', sans-serif; font-size: 40px; font-weight: 700; color: #1D3F6E">100%</span><span style="line-height: 1.35">certified Early Childhood Educators</span></div>
-<div style="flex: 1 1 200px; background: #FFFFFF; border-radius: 22px; padding: 22px; display: flex; gap: 14px; align-items: center"><span style="font-family: 'Fredoka', sans-serif; font-size: 40px; font-weight: 700; color: #1D3F6E">0</span><span style="line-height: 1.35">screens in the toddler room</span></div>
+<div><img class="paper" src="images/hero.jpg" alt="A tutor reads with a teenage girl with Down syndrome while a boy who uses a wheelchair works on a tablet beside them" style="aspect-ratio:3 / 2;" loading="lazy"></div>
 </div>
 </section>
 
-<section style="max-width: 1200px; margin: 0 auto; padding: 96px 24px 40px">
-<div style="text-align: center; max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px">
-<p style="margin: 0; font-weight: 800; color: #B5521F; letter-spacing: 0.1em; text-transform: uppercase; font-size: 13px">The Roots toddler program</p>
-<h2 style="margin: 0; font-size: 50px; line-height: 1.05; color: #1D3F6E">Four roots that grow a whole child</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6">Each root follows one of the four holistic goals in Flight, Alberta's early learning and care framework.</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 48px">
-<a href="roots.html" style="flex: 1 1 250px; text-decoration: none; color: #1B2A3D; background: #FFFFFF; border-radius: 28px; padding: 18px 18px 26px; display: flex; flex-direction: column; gap: 10px">
-<img src="images/r1.jpg" alt="Illustration of a toddler climbing a soft ramp beside a sunflower" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 20px; background: #FFF4D6">
-<h3 style="margin: 6px 8px 0; font-size: 24px; color: #1D3F6E">Well-being</h3>
-<p style="margin: 0 8px; line-height: 1.55">Strong bodies and steady hearts: active play, healthy meals, rest and little safety habits.</p>
-</a>
-<a href="roots.html" style="flex: 1 1 250px; text-decoration: none; color: #1B2A3D; background: #FFFFFF; border-radius: 28px; padding: 18px 18px 26px; display: flex; flex-direction: column; gap: 10px">
-<img src="images/r2.jpg" alt="Illustration of a toddler looking at a ladybug through a magnifying glass" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 20px; background: #DCEEFA">
-<h3 style="margin: 6px 8px 0; font-size: 24px; color: #1D3F6E">Play and Discovery</h3>
-<p style="margin: 0 8px; line-height: 1.55">Curious minds: sensory play, building, pretending and exploring outdoors.</p>
-</a>
-<a href="roots.html" style="flex: 1 1 250px; text-decoration: none; color: #1B2A3D; background: #FFFFFF; border-radius: 28px; padding: 18px 18px 26px; display: flex; flex-direction: column; gap: 10px">
-<img src="images/r3.jpg" alt="Illustration of a toddler reading a picture book with music notes floating above" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 20px; background: #FDE3D8">
-<h3 style="margin: 6px 8px 0; font-size: 24px; color: #1D3F6E">Communication</h3>
-<p style="margin: 0 8px; line-height: 1.55">A growing voice: stories, songs, new words every week and first scribbles.</p>
-</a>
-<a href="roots.html" style="flex: 1 1 250px; text-decoration: none; color: #1B2A3D; background: #FFFFFF; border-radius: 28px; padding: 18px 18px 26px; display: flex; flex-direction: column; gap: 10px">
-<img src="images/r4.jpg" alt="Illustration of two toddlers watering a plant together" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 20px; background: #E3EEF8">
-<h3 style="margin: 6px 8px 0; font-size: 24px; color: #1D3F6E">Belonging</h3>
-<p style="margin: 0 8px; line-height: 1.55">Living kindly: friends, turn-taking, caring for others and celebrating every family.</p>
-</a>
-</div>
-</section>
-
-<section id="standards" style="padding: 56px 24px">
-<div style="max-width: 1200px; margin: 0 auto; background: #1D3F6E; color: #FFFFFF; border-radius: 40px; padding: 56px 48px; display: flex; flex-direction: column; gap: 32px">
-<div style="max-width: 760px; display: flex; flex-direction: column; gap: 12px">
-<h2 style="margin: 0; font-size: 44px; line-height: 1.1; color: #FFFFFF">Built on Canadian standards, <span style="color: #F7C548">from day one</span></h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #E4EDF7">Every part of The Roots follows official Alberta and Canadian guidance for young children. Here's what shapes your child's day.</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 16px">
-<div style="flex: 1 1 200px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18); border-radius: 22px; padding: 22px"><p style="margin: 0; font-family: 'Fredoka', sans-serif; font-size: 20px; color: #F7C548">Flight framework</p><p style="margin: 8px 0 0; line-height: 1.5; color: #E4EDF7">Alberta's early learning curriculum shapes what and how we teach.</p></div>
-<div style="flex: 1 1 200px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18); border-radius: 22px; padding: 22px"><p style="margin: 0; font-family: 'Fredoka', sans-serif; font-size: 20px; color: #F7C548">ELCC Act licence</p><p style="margin: 8px 0 0; line-height: 1.5; color: #E4EDF7">Licensed by Alberta for ratios, group sizes and certified staff. [Licence #]</p></div>
-<div style="flex: 1 1 200px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18); border-radius: 22px; padding: 22px"><p style="margin: 0; font-family: 'Fredoka', sans-serif; font-size: 20px; color: #F7C548">24-hour movement</p><p style="margin: 8px 0 0; line-height: 1.5; color: #E4EDF7">Canada's guidelines for active play, rest and no screens for toddlers.</p></div>
-<div style="flex: 1 1 200px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18); border-radius: 22px; padding: 22px"><p style="margin: 0; font-family: 'Fredoka', sans-serif; font-size: 20px; color: #F7C548">Paediatric milestones</p><p style="margin: 8px 0 0; line-height: 1.5; color: #E4EDF7">We track growth using the Canadian Paediatric Society's milestones.</p></div>
-<div style="flex: 1 1 200px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18); border-radius: 22px; padding: 22px"><p style="margin: 0; font-family: 'Fredoka', sans-serif; font-size: 20px; color: #F7C548">Canada's Food Guide</p><p style="margin: 8px 0 0; line-height: 1.5; color: #E4EDF7">Meals and snacks rich in vegetables, fruit, whole grains and protein.</p></div>
+<section class="band" aria-labelledby="help">
+<div class="wrap">
+<h2 id="help">How can we help?</h2>
+<div class="grid" style="margin-top:24px">
+<div class="card"><h3>I'm a parent or caregiver</h3><p>Find the right program for your child, or get help understanding IEPs and Ontario funding.</p><a href="contact.html" style="font-weight:700">Get support<span aria-hidden="true"> →</span></a></div><div class="card"><h3>I'm a teen</h3><p>Build skills, make friends and plan your next steps, your way.</p><a href="programs.html" style="font-weight:700">See programs<span aria-hidden="true"> →</span></a></div><div class="card"><h3>I'm an educator or school</h3><p>Partner with us to support students in and beyond the classroom.</p><a href="get-involved.html" style="font-weight:700">Partner with us<span aria-hidden="true"> →</span></a></div><div class="card"><h3>I want to volunteer</h3><p>Share your time and skills with young learners.</p><a href="get-involved.html" style="font-weight:700">Volunteer<span aria-hidden="true"> →</span></a></div><div class="card"><h3>I'm looking for work</h3><p>Join our team of instructors and tutors.</p><a href="careers.html" style="font-weight:700">See jobs<span aria-hidden="true"> →</span></a></div><div class="card"><h3>I have a question</h3><p>Talk to a real person. We reply within two business days.</p><a href="contact.html" style="font-weight:700">Contact us<span aria-hidden="true"> →</span></a></div>
 </div>
 </div>
 </section>
 
-<section id="day" style="max-width: 1200px; margin: 0 auto; padding: 56px 24px">
-<h2 style="margin: 0; font-size: 44px; color: #1D3F6E; text-align: center">A day that follows the sun</h2>
-<div style="position: relative; margin-top: 44px">
-<div aria-hidden="true" style="position: absolute; left: 4%; right: 4%; top: 27px; border-top: 4px dashed #9FCBEA"></div>
-<div style="position: relative; display: flex; flex-wrap: wrap; gap: 16px">
-<div style="flex: 1 1 150px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 10px"><span style="width: 58px; height: 58px; border-radius: 50%; background: #FFE9A8; border: 4px solid #F7C548; display: flex; align-items: center; justify-content: center; font-weight: 800; color: #1D3F6E; font-size: 14px">7:30</span><p style="margin: 0; line-height: 1.45">Warm welcome and free play</p></div>
-<div style="flex: 1 1 150px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 10px"><span style="width: 58px; height: 58px; border-radius: 50%; background: #FFE9A8; border: 4px solid #F7C548; display: flex; align-items: center; justify-content: center; font-weight: 800; color: #1D3F6E; font-size: 14px">9:30</span><p style="margin: 0; line-height: 1.45">Circle time, songs and a story</p></div>
-<div style="flex: 1 1 150px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 10px"><span style="width: 58px; height: 58px; border-radius: 50%; background: #FFE9A8; border: 4px solid #F7C548; display: flex; align-items: center; justify-content: center; font-weight: 800; color: #1D3F6E; font-size: 14px">9:45</span><p style="margin: 0; line-height: 1.45">Play and discovery invitations</p></div>
-<div style="flex: 1 1 150px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 10px"><span style="width: 58px; height: 58px; border-radius: 50%; background: #FFE9A8; border: 4px solid #F7C548; display: flex; align-items: center; justify-content: center; font-weight: 800; color: #1D3F6E; font-size: 14px">10:45</span><p style="margin: 0; line-height: 1.45">Outdoor play, every day</p></div>
-<div style="flex: 1 1 150px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 10px"><span style="width: 58px; height: 58px; border-radius: 50%; background: #DCEEFA; border: 4px solid #9FCBEA; display: flex; align-items: center; justify-content: center; font-weight: 800; color: #1D3F6E; font-size: 14px">12:15</span><p style="margin: 0; line-height: 1.45">Lunch, then rest and naps</p></div>
-<div style="flex: 1 1 150px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 10px"><span style="width: 58px; height: 58px; border-radius: 50%; background: #DCEEFA; border: 4px solid #9FCBEA; display: flex; align-items: center; justify-content: center; font-weight: 800; color: #1D3F6E; font-size: 14px">3:00</span><p style="margin: 0; line-height: 1.45">Music, movement and pickup</p></div>
+<section class="band" style="background:#fff" aria-labelledby="progs">
+<div class="wrap">
+<h2 id="progs">Our programs</h2>
+<p style="max-width:720px">Every program starts with getting to know your child: how they learn, what they love, what's hard, and what your family hopes for.</p>
+<div class="grid" style="margin-top:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))">
+<article class="card" style="padding:16px 16px 24px;background:var(--bg)"><img class="paper" src="images/learn.jpg" alt="A boy wearing hearing aids counts colourful blocks with his tutor" style="aspect-ratio:4 / 3;" loading="lazy"><h3 style="margin:18px 8px 4px">Learn Your Way</h3><p style="margin:0 8px 10px;color:var(--muted);font-weight:700;font-size:16px">Learning support and tutoring</p><p style="margin:0 8px 12px">One-on-one and small-group tutoring in reading, writing and math, built around each student's goals.</p><a href="programs.html#learn" style="margin:0 8px;font-weight:700">Learn more<span class="visually-hidden" style="position:absolute;left:-9999px"> about Learn Your Way</span><span aria-hidden="true"> →</span></a></article><article class="card" style="padding:16px 16px 24px;background:var(--bg)"><img class="paper" src="images/life.jpg" alt="Two teenagers, one wearing noise-cancelling headphones, pay for fruit at a market stall" style="aspect-ratio:4 / 3;" loading="lazy"><h3 style="margin:18px 8px 4px">Ready for Life</h3><p style="margin:0 8px 10px;color:var(--muted);font-weight:700;font-size:16px">Life and safety skills</p><p style="margin:0 8px 12px">Practical life and safety skills for growing independence at home, at school and in the community.</p><a href="programs.html#life" style="margin:0 8px;font-weight:700">Learn more<span class="visually-hidden" style="position:absolute;left:-9999px"> about Ready for Life</span><span aria-hidden="true"> →</span></a></article><article class="card" style="padding:16px 16px 24px;background:var(--bg)"><img class="paper" src="images/friends.jpg" alt="Children, one using a walker and one holding a communication tablet, paint a colourful mural together" style="aspect-ratio:4 / 3;" loading="lazy"><h3 style="margin:18px 8px 4px">Friends &amp; Fun Club</h3><p style="margin:0 8px 10px;color:var(--muted);font-weight:700;font-size:16px">Social and recreation groups</p><p style="margin:0 8px 12px">Social skills, friendship and inclusive recreation in a group where everyone belongs.</p><a href="programs.html#friends" style="margin:0 8px;font-weight:700">Learn more<span class="visually-hidden" style="position:absolute;left:-9999px"> about Friends &amp; Fun Club</span><span aria-hidden="true"> →</span></a></article><article class="card" style="padding:16px 16px 24px;background:var(--bg)"><img class="paper" src="images/family.jpg" alt="Parents review papers with a family coordinator at a kitchen table while their daughter draws" style="aspect-ratio:4 / 3;" loading="lazy"><h3 style="margin:18px 8px 4px">Family Compass</h3><p style="margin:0 8px 10px;color:var(--muted);font-weight:700;font-size:16px">Family navigation and support</p><p style="margin:0 8px 12px">Help for parents to understand school plans and Ontario funding programs, plus workshops and parent circles.</p><a href="programs.html#family" style="margin:0 8px;font-weight:700">Learn more<span class="visually-hidden" style="position:absolute;left:-9999px"> about Family Compass</span><span aria-hidden="true"> →</span></a></article>
 </div>
 </div>
 </section>
 
-<section style="max-width: 1200px; margin: 0 auto; padding: 40px 24px; display: flex; flex-wrap: wrap; gap: 24px">
-<div style="flex: 1 1 520px; min-width: 0; background: #FFFFFF; border-radius: 32px; overflow: hidden; display: flex; flex-direction: column">
-<img src="images/winter.jpg" alt="Illustration of toddlers in snowsuits playing in the snow under a blue sky" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
-<div style="padding: 28px 32px 32px"><h3 style="margin: 0 0 8px; font-size: 28px; color: #1D3F6E">Outside every day, even in a Calgary winter</h3><p style="margin: 0; line-height: 1.6">Fresh air and big movement in every season, with a cosy clothing list for families.</p></div>
+<section class="band" aria-labelledby="commit">
+<div class="wrap">
+<div style="background:var(--navy);color:#fff;border-radius:32px;padding:clamp(28px,5vw,56px)">
+<h2 id="commit" style="color:#fff">Our commitments to your family</h2>
+<div class="grid" style="margin-top:24px">
+<div><h3 style="color:var(--sun)">Every learner has a plan</h3><p>We start by getting to know your child's strengths, needs and goals.</p></div>
+<div><h3 style="color:var(--sun)">Small groups</h3><p>So every child gets real attention.</p></div>
+<div><h3 style="color:var(--sun)">Families are partners</h3><p>You'll always know what we're working on and why.</p></div>
+<div><h3 style="color:var(--sun)">Accessible by design</h3><p>Our spaces, materials and website are built for everyone.</p></div>
 </div>
-<div style="flex: 1 1 520px; min-width: 0; background: #FFFFFF; border-radius: 32px; overflow: hidden; display: flex; flex-direction: column">
-<img src="images/read.jpg" alt="Illustration of an educator reading a picture book to a group of toddlers" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
-<div style="padding: 28px 32px 32px"><h3 style="margin: 0 0 8px; font-size: 28px; color: #1D3F6E">Small groups, run for children, not profit</h3><p style="margin: 0; line-height: 1.6">EmpowerEd Community Initiative is a not-for-profit. Everything goes back into our educators, our room and your child's day.</p></div>
-</div>
-</section>
-
-<section id="fees" style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 56px; display: flex; flex-wrap: wrap; gap: 24px">
-<div style="flex: 1 1 460px; min-width: 0; background: #DCEEFA; border-radius: 32px; padding: 40px; display: flex; flex-direction: column; gap: 12px">
-<h2 style="margin: 0; font-size: 34px; color: #1D3F6E">Enrolment and fees</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6">[Monthly fee]. Alberta's childcare affordability funding lowers fees for families in licensed programs. Send an inquiry and we'll explain what applies to you.</p>
-</div>
-<div id="careers" style="flex: 1 1 460px; min-width: 0; background: #FFE9A8; border-radius: 32px; padding: 40px; display: flex; flex-direction: column; gap: 12px">
-<h2 style="margin: 0; font-size: 34px; color: #1D3F6E">Grow with us</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6">We're building our founding team of warm, curious Early Childhood Educators who believe toddlers learn best through play.</p>
-<a href="careers.html" style="font-weight: 800; font-size: 17px">See open roles →</a>
-</div>
-</section>
-
-<section id="inquire" style="background: #DCEEFA">
-<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
-<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
-<h2 style="margin: 0; font-size: 50px; line-height: 1.05; color: #1D3F6E">Save a spot for your little one</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6">Tell us a little about your family. Your inquiry comes straight to our inbox, and a real person replies within one business day.</p>
-<img src="images/welcome.jpg" alt="Illustration of a parent and toddler arriving at a welcoming childcare door" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 28px; border: 8px solid #FFFFFF; box-sizing: border-box">
-<p style="margin: 0; line-height: 1.6"><strong>Prefer to talk?</strong> [Phone] · [your@email]<br>[Centre address], NE Calgary</p>
-</div>
-<div style="flex: 1 1 520px; min-width: 0; background: #FFFFFF; border-radius: 32px; padding: 36px; box-shadow: 0 16px 40px rgba(29,63,110,0.12)">
-<div id="thanks" hidden style="text-align: center; padding: 48px 12px; display: flex; flex-direction: column; gap: 14px; align-items: center">
-<svg width="72" height="72" viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="36" fill="#F7C548"></circle><path d="M22 37l9 9 19-20" stroke="#1D3F6E" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-<h3 style="margin: 0; font-size: 30px; color: #1D3F6E">Thank you! We've got it.</h3>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; max-width: 380px">Your inquiry is on its way to our team. We'll reply within one business day.</p>
-<button type="button" id="again" style="margin-top: 8px; font: inherit; font-weight: 800; background: none; border: 2px solid #1D3F6E; color: #1D3F6E; padding: 12px 22px; border-radius: 999px; cursor: pointer">Send another inquiry</button>
-</div>
-<form id="inq" style="display: flex; flex-direction: column; gap: 18px">
-<h3 style="margin: 0; font-size: 26px; color: #1D3F6E">Inquiry form</h3>
-<div style="display: flex; flex-wrap: wrap; gap: 16px">
-<label style="flex: 1 1 220px">Parent or guardian name<input type="text" name="name" required autocomplete="name"></label>
-<label style="flex: 1 1 220px">Email<input type="email" name="email" required autocomplete="email"></label>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 16px">
-<label style="flex: 1 1 220px">Phone<input type="tel" name="phone" autocomplete="tel"></label>
-<label style="flex: 1 1 220px">Child's age<select name="age" required><option value="">Choose one</option><option>Under 19 months</option><option>19 to 24 months</option><option>2 to 2½ years</option><option>2½ to 3 years</option></select></label>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 16px">
-<label style="flex: 1 1 220px">Hoped-for start<input type="month" name="start"></label>
-<label style="flex: 1 1 220px">How did you hear about us?<select name="source"><option value="">Choose one</option><option>Friend or family</option><option>Google search</option><option>Social media</option><option>Community event</option><option>Other</option></select></label>
-</div>
-<label>Anything you'd like us to know?<textarea name="message" rows="4" placeholder="Questions, your child's routines, a tour request..."></textarea></label>
-<label style="flex-direction: row; align-items: flex-start; gap: 10px; font-weight: 400; font-size: 14px; line-height: 1.5"><input type="checkbox" name="consent" required style="width: 20px; height: 20px; margin-top: 2px; padding: 0">I agree that EmpowerEd may use these details to reply to my inquiry. We never sell your information. <a href="privacy.html">Privacy Policy</a></label>
-<button type="submit" style="font: inherit; font-weight: 800; font-size: 18px; background: #1D3F6E; color: #FFFFFF; border: none; padding: 17px 28px; border-radius: 999px; cursor: pointer">Send my inquiry</button>
-<p style="margin: 0; font-size: 13px; color: #4A5A6E">Inquiries are emailed directly to [your@email].</p>
-</form>
 </div>
 </div>
 </section>
 
-<footer style="background: #122A4B; color: #E4EDF7">
-<div style="max-width: 1200px; margin: 0 auto; padding: 48px 24px; display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; font-size: 15px; line-height: 1.7">
-<div style="flex: 1 1 320px">
-<p style="margin: 0 0 6px; font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: 26px; color: #FFFFFF">Empower<span style="color: #F7C548">Ed</span></p>
-<p style="margin: 0">EmpowerEd Community Initiative, a not-for-profit corporation (Canada, no. 1833534-6). Licensed under Alberta's Early Learning and Child Care Act [Licence #]. Toddler care in NE Calgary, Alberta.</p>
+<section class="band" style="padding-top:0" aria-labelledby="fam">
+<div class="wrap split">
+<div><img class="paper" src="images/about.jpg" alt="Children and teens, including a wheelchair user, a child with a communication tablet and a child with a cane, sit in a circle with two educators" style="aspect-ratio:4 / 3;" loading="lazy"></div>
+<div>
+<h2 id="fam">You don't have to figure out the system alone</h2>
+<p>IEPs, IPRC meetings, Special Services at Home, the Ontario Autism Program: Ontario's supports can be hard to navigate. Our family resources explain them in plain language, and our Family Compass team can walk you through each step.</p>
+<a class="btn alt" href="families.html">Read the family guides</a>
 </div>
-<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 10px 24px; align-content: flex-start">
-<a href="index.html" style="color: #E4EDF7">Home</a><a href="roots.html" style="color: #E4EDF7">The Roots</a><a href="toddler-daycare-calgary.html" style="color: #E4EDF7">Parent Guide</a><a href="careers.html" style="color: #E4EDF7">Careers</a><a href="index.html#inquire" style="color: #E4EDF7">Contact</a><a href="privacy.html" style="color: #E4EDF7">Privacy Policy</a>
+</div>
+</section>
+
+<section class="band" style="background:var(--sun)" aria-labelledby="cta">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
+<div style="flex:1 1 420px"><h2 id="cta" style="color:var(--navy2)">Let's find the right fit for your child.</h2><p style="margin:0;font-size:19px">Tell us a little about your family, and we'll reply within two business days.</p></div>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn" href="contact.html">Get Support</a></div>
+</div>
+</section>
+</main>
+<footer style="background:#122A4B;color:#E6EEF7">
+<div class="wrap" style="padding-top:52px;padding-bottom:44px">
+<div style="display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between">
+<div style="flex:1 1 380px">
+<p style="font-family:'Fredoka',sans-serif;font-weight:600;font-size:26px;color:#fff;margin-bottom:8px">Empower<span style="color:#F7C548">Ed</span></p>
+<p>EmpowerEd is committed to accessibility, inclusion and belonging for every learner and family.</p>
+<p style="color:#C9D6E6;font-size:16px">[Land acknowledgment naming the Nations and treaty for [City], confirmed with local Indigenous organizations.]</p>
+</div>
+<div style="flex:1 1 260px">
+<p style="font-weight:700;color:#fff;margin-bottom:6px">Contact</p>
+<p style="margin:0">[Address], [City], Ontario<br>Phone: [Phone]<br>Email: [Email]<br>Hours: [Hours]</p>
+</div>
+<nav aria-label="Footer" style="flex:1 1 200px;display:flex;flex-direction:column;gap:6px">
+<a href="programs.html" style="color:#E6EEF7">Programs</a><a href="families.html" style="color:#E6EEF7">Family resources</a><a href="careers.html" style="color:#E6EEF7">Careers</a><a href="accessibility.html" style="color:#E6EEF7">Accessibility</a><a href="privacy.html" style="color:#E6EEF7">Privacy Policy</a>
 </nav>
+</div>
+<p style="margin:32px 0 0;font-size:15px;color:#C9D6E6">EmpowerEd Community Initiative, a not-for-profit corporation (Canada, no. 1833534-6).</p>
 </div>
 </footer>
 
-</div>
-<script>{const f=document.getElementById('inq'),t=document.getElementById('thanks');
-f.addEventListener('submit',e=>{e.preventDefault();f.hidden=true;t.hidden=false;t.style.display='flex';});
-document.getElementById('again').addEventListener('click',()=>{f.reset();t.hidden=true;t.style.display='';f.hidden=false;});}</script>
 </body>
 </html>

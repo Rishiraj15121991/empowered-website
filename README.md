@@ -1,36 +1,31 @@
 # EmpowerEd Community Initiative website
 
-Static website for EmpowerEd's toddler program, The Roots (19 months to 3 years, NE Calgary).
+Static website for EmpowerEd, a not-for-profit teaching children and teens (ages 4 to 18) with disabilities in Ontario and supporting their families.
 
 ## Pages
 
 | File | Page |
 | --- | --- |
-| `index.html` | Home: program overview, standards, daily rhythm and inquiry form |
-| `roots.html` | The Roots program: curriculum, milestones, day schedule and FAQ |
-| `toddler-daycare-calgary.html` | Parent guide to toddler daycare and early childhood education in Calgary (written for search) |
-| `careers.html` | Early Childhood Educator job posting |
-| `privacy.html` | Privacy policy under Alberta's Personal Information Protection Act (PIPA) |
-| `images/` | Storybook illustrations and the favicon |
-| `sitemap.xml`, `robots.txt` | Help search engines find every page |
+| `index.html` | Home: welcome, quick paths, programs, commitments, family resources teaser |
+| `programs.html` | Learn Your Way, Ready for Life, Friends & Fun Club and Family Compass |
+| `about.html` | Mission, values, approach, team and board |
+| `families.html` | Plain-language guides to IEPs, the IPRC, SSAH, ACSD and the Ontario Autism Program |
+| `get-involved.html` | Volunteering, school and community partnerships, student placements |
+| `contact.html` | Get Support inquiry form and contact details |
+| `careers.html` | Instructor and facilitator jobs |
+| `accessibility.html` | Accessibility statement (AODA, WCAG 2.1 AA) |
+| `privacy.html` | Privacy policy following PIPEDA |
+| `images/` | Editorial collage illustrations (artwork, not photos of participants) and favicon |
 
 ## Hosting on Vercel
 
-1. In Vercel, choose **Add New → Project** and import this repository.
-2. Leave the framework preset as **Other**. There is no build command, and the output directory is the repository root.
-3. Deploy.
+Import this repository as a new Vercel project with the **Other** framework preset and no build command.
 
-The site address `https://empowered-website.vercel.app` is used in the canonical tags, social sharing tags, structured data, `sitemap.xml` and `robots.txt`. If Vercel gives you a different address, or when you connect your own domain, find and replace it across all files.
+The address `https://empowered-website.vercel.app` is used in canonical tags, social tags, structured data, `sitemap.xml` and `robots.txt`. Replace it everywhere if your address is different.
 
 ## Before launch
 
-- Replace the placeholders in square brackets: [your@email], [careers@email], [privacy@email], [Phone], [Centre address], [Licence #], [Monthly fee], [Hourly wage range], [parent app], [Date], and the service providers and countries in the privacy policy table.
-- Connect the inquiry form to email delivery. The form currently shows a thank-you message but doesn't send anything.
+- Replace every placeholder in square brackets, especially [City], [Phone], [Email], [Address], [Hours], the land acknowledgment, program formats and fees, team bios, and the privacy policy's service providers.
+- Connect the inquiry form to email delivery. It currently validates and shows a thank-you message but sends nothing.
 - Have the privacy policy reviewed by a lawyer.
-
-## Getting found on Google
-
-1. Add the site to Google Search Console and submit `sitemap.xml`.
-2. Create a Google Business Profile for the centre with the same name, address and phone number as the website.
-3. Post the ECE job on Alberta's ALIS job board and Job Bank, linking back to `careers.html`.
-4. Ask local parent groups and directories to link to the site.
+- Run an accessibility check (for example WAVE or axe) after the real content is in.
