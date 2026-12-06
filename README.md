@@ -17,11 +17,30 @@ Static website for EmpowerEd, a not-for-profit teaching children and teens (ages
 | `privacy.html` | Privacy policy following PIPEDA |
 | `images/` | Editorial collage illustrations (artwork, not photos of participants) and favicon |
 
-## Hosting on Vercel
+## Hosting on Namecheap from GitHub
 
-Import this repository as a new Vercel project with the **Other** framework preset and no build command.
+Two ways to publish this repository to Namecheap shared hosting (cPanel). Use one.
 
-The address `https://empowered-website-hazel.vercel.app` is used in canonical tags, social tags, structured data, `sitemap.xml` and `robots.txt`. Replace it everywhere if your address is different.
+### Option A: automatic upload with GitHub Actions (recommended)
+
+Every push to `main` uploads the site to `public_html` over FTPS.
+
+1. In cPanel, open **FTP Accounts** and note the FTP server, username and password (or create an FTP account for `public_html`).
+2. In this GitHub repository, open **Settings → Secrets and variables → Actions** and add `FTP_SERVER`, `FTP_USERNAME` and `FTP_PASSWORD`.
+3. Open the **Actions** tab, choose **Deploy to Namecheap** and click **Run workflow**. After that, every push deploys automatically.
+
+### Option B: cPanel Git Version Control
+
+1. In cPanel, open **Files → Git Version Control → Create**, turn on **Clone a Repository** and paste this repository's URL. A private repository needs an SSH deploy key: create one in cPanel's **SSH Access**, then add its public key under the GitHub repository's **Settings → Deploy keys**.
+2. Use a repository path outside `public_html`, for example `repositories/empowered-website`.
+3. To publish, open **Manage → Pull or Deploy**, click **Update from Remote**, then **Deploy HEAD Commit**. The `.cpanel.yml` file copies the site into `public_html`.
+
+### After either option
+
+- Turn on SSL for the domain in cPanel (Namecheap includes free SSL on its hosting plans). The `.htaccess` file then redirects every visit to HTTPS.
+- Replace the temporary address `https://empowered-website-hazel.vercel.app` in canonical tags, social tags, structured data, `sitemap.xml` and `robots.txt` with the real domain.
+
+The repository also stays connected to Vercel, which builds a preview of every push. Disconnect it in Vercel if you no longer need it.
 
 ## Before launch
 

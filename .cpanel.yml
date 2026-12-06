@@ -1,0 +1,11 @@
+---
+# Used by cPanel's Git Version Control (Namecheap shared hosting).
+# Copies the website files into public_html each time you click
+# "Deploy HEAD Commit" (or automatically after "Update from Remote").
+deployment:
+  tasks:
+    - export DEPLOYPATH=$HOME/public_html/
+    - /bin/mkdir -p $DEPLOYPATH
+    - /bin/cp -f *.html $DEPLOYPATH
+    - /bin/cp -f robots.txt sitemap.xml .htaccess $DEPLOYPATH
+    - /bin/cp -Rf images $DEPLOYPATH
