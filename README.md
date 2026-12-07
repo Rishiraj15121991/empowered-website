@@ -27,7 +27,8 @@ Every push to `main` uploads the site to `public_html` over FTPS.
 
 1. In cPanel, open **FTP Accounts** and note the FTP server, username and password (or create an FTP account for `public_html`).
 2. In this GitHub repository, open **Settings → Secrets and variables → Actions** and add `FTP_SERVER`, `FTP_USERNAME` and `FTP_PASSWORD`.
-3. Open the **Actions** tab, choose **Deploy to Namecheap** and click **Run workflow**. After that, every push deploys automatically.
+3. If the FTP account opens directly inside `public_html` (common for extra FTP accounts), add a repository **variable** `FTP_SERVER_DIR` with the value `./`. The main cPanel FTP login needs nothing extra.
+4. Open the **Actions** tab, enable workflows if GitHub asks, choose **Deploy to Namecheap** and click **Run workflow**. After that, every push deploys automatically.
 
 ### Option B: cPanel Git Version Control
 

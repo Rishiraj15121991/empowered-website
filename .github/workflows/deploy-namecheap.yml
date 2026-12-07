@@ -5,6 +5,10 @@ name: Deploy to Namecheap
 #   FTP_SERVER    e.g. ftp.yourdomain.ca
 #   FTP_USERNAME  the cPanel FTP account
 #   FTP_PASSWORD  that account's password
+# Optional repository variable (Settings > Secrets and variables > Actions > Variables):
+#   FTP_SERVER_DIR  folder to upload into, relative to where the FTP login lands.
+#                   Default "public_html/" suits the main cPanel FTP login.
+#                   If your FTP account already opens inside public_html, set it to "./".
 # Until FTP_SERVER is set, the upload step is skipped, so nothing fails.
 
 on:
@@ -32,7 +36,7 @@ jobs:
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftps
-          server-dir: public_html/
+          server-dir: ${{ vars.FTP_SERVER_DIR || 'public_html/' }}
           exclude: |
             **/.git*
             **/.git*/**
