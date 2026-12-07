@@ -1,5 +1,8 @@
 # Apache settings for Namecheap shared hosting
 
+# Open our home page first, ahead of any hosting placeholder files
+DirectoryIndex index.html
+
 # Always use HTTPS (turn on Namecheap's free SSL for the domain first)
 RewriteEngine On
 RewriteCond %{HTTPS} off
