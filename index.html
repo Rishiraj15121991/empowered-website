@@ -143,6 +143,25 @@ legend{font-weight:700;padding:0 6px}
 </div>
 </section>
 
+<section id="donate" class="band" style="padding-top:0" aria-labelledby="donate-h">
+<div class="wrap">
+<div class="card" style="display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;border:3px solid var(--sun)">
+<div style="flex:1 1 420px">
+<h2 id="donate-h" style="font-size:32px">Donate</h2>
+<p>Help more children learn, grow and belong. Every gift goes straight into our programs, learning materials and instructors.</p>
+<p style="margin:0;font-size:15px;color:var(--muted)">EmpowerEd Community Initiative is a not-for-profit corporation, not a registered charity, so we can't issue tax receipts for donations.</p>
+</div>
+<div style="flex:1 1 300px;background:var(--sunl);border-radius:18px;padding:20px 22px">
+<p style="margin:0 0 6px;font-weight:700">Give by Interac e-Transfer to:</p>
+<p style="margin:0 0 12px;font-size:19px;font-weight:700;overflow-wrap:anywhere;color:var(--navy)" id="donate-email">donations@empoweredcommunityinitiative.com</p>
+<button type="button" id="copy-donate" class="btn alt" style="cursor:pointer;font:inherit;font-weight:700;min-height:46px;padding:8px 20px;font-size:16px">Copy email address</button>
+<span id="copy-msg" role="status" style="margin-left:10px;font-weight:700"></span>
+<p style="margin:12px 0 0;font-size:15px">Please add your name and email in the message so we can say thank you.</p>
+</div>
+</div>
+</div>
+</section>
+
 <section class="band" style="background:var(--sun)" aria-labelledby="cta">
 <div class="wrap" style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
 <div style="flex:1 1 420px"><h2 id="cta" style="color:var(--navy2)">Let's find the right fit for your child.</h2><p style="margin:0;font-size:19px">Tell us a little about your family, and we'll reply within two business days.</p></div>
@@ -160,15 +179,16 @@ legend{font-weight:700;padding:0 6px}
 </div>
 <div style="flex:1 1 260px">
 <p style="font-weight:700;color:#fff;margin-bottom:6px">Contact</p>
-<address style="font-style:normal">4230 Sherwoodtowne Blvd, Unit 505<br>Mississauga, ON L4Z 2G6<br>Phone: <a style="color:#E6EEF7" href="tel:+16479469541">647-946-9541</a><br>Email: <a style="color:#E6EEF7" href="mailto:info@empoweredcommunityinitiative.com">info@empoweredcommunityinitiative.com</a><br>Hours: [Hours]</address>
+<address style="font-style:normal">4230 Sherwoodtowne Blvd, Unit 505<br>Mississauga, ON L4Z 2G6<br>Phone: <a style="color:#E6EEF7" href="tel:+16479469541">647-946-9541</a><br>Email: <a style="color:#E6EEF7" href="mailto:info@empoweredcommunityinitiative.com">info@empoweredcommunityinitiative.com</a><br>Hours: 10 am – 3 pm</address>
 </div>
 <nav aria-label="Footer" style="flex:1 1 200px;display:flex;flex-direction:column;gap:6px">
-<a href="programs.html" style="color:#E6EEF7">Programs</a><a href="families.html" style="color:#E6EEF7">Family resources</a><a href="careers.html" style="color:#E6EEF7">Careers</a><a href="accessibility.html" style="color:#E6EEF7">Accessibility</a><a href="privacy.html" style="color:#E6EEF7">Privacy Policy</a>
+<a href="programs.html" style="color:#E6EEF7">Programs</a><a href="families.html" style="color:#E6EEF7">Family resources</a><a href="index.html#donate" style="color:#E6EEF7">Donate</a><a href="careers.html" style="color:#E6EEF7">Careers</a><a href="accessibility.html" style="color:#E6EEF7">Accessibility</a><a href="privacy.html" style="color:#E6EEF7">Privacy Policy</a>
 </nav>
 </div>
 <p style="margin:32px 0 0;font-size:15px;color:#C9D6E6">EmpowerEd Community Initiative, a not-for-profit corporation (Canada, no. 1833534-6).</p>
 </div>
 </footer>
-
+<script>{const b=document.getElementById('copy-donate'),m=document.getElementById('copy-msg');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('donations@empoweredcommunityinitiative.com');m.textContent='Copied';}catch(e){m.textContent='Select the address above to copy it';}setTimeout(()=>m.textContent='',4000);});}</script>
 </body>
 </html>

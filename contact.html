@@ -92,9 +92,7 @@ legend{font-weight:700;padding:0 6px}
 <h1>Get support</h1>
 <p style="font-size:20px;margin-top:16px">Tell us a little about your family and what you're looking for. A member of our team will reply within two business days. You don't need to have everything figured out.</p>
 <h2 style="font-size:26px;margin-top:28px">Other ways to reach us</h2>
-<address style="font-style:normal;margin-bottom:14px">Phone: <a href="tel:+16479469541">647-946-9541</a><br>Email: <a href="mailto:info@empoweredcommunityinitiative.com">info@empoweredcommunityinitiative.com</a><br>4230 Sherwoodtowne Blvd, Unit 505<br>Mississauga, ON L4Z 2G6<br>Hours: [Hours]</address>
-<h2 style="font-size:26px">About our space</h2>
-<p>[Describe step-free access, accessible washroom, parking, transit and a quiet space.]</p>
+<address style="font-style:normal;margin-bottom:14px">Phone: <a href="tel:+16479469541">647-946-9541</a><br>Email: <a href="mailto:info@empoweredcommunityinitiative.com">info@empoweredcommunityinitiative.com</a><br>4230 Sherwoodtowne Blvd, Unit 505<br>Mississauga, ON L4Z 2G6<br>Hours: 10 am – 3 pm</address>
 </div>
 <div class="card" style="padding:clamp(22px,4vw,36px)">
 <div id="thanks" hidden tabindex="-1" style="text-align:center;padding:36px 8px">
@@ -102,11 +100,13 @@ legend{font-weight:700;padding:0 6px}
 <p>We've received your message and will reply within two business days.</p>
 <button type="button" id="again" class="btn alt" style="cursor:pointer;font:inherit;font-weight:700">Send another message</button>
 </div>
-<form id="inq" novalidate style="display:flex;flex-direction:column;gap:18px">
+<form id="inq" action="send.php" method="post" novalidate style="display:flex;flex-direction:column;gap:18px">
 <h2 style="font-size:28px;margin:0">Inquiry form</h2>
 <p style="margin:0;font-size:16px">Fields marked <span aria-hidden="true">*</span><span style="position:absolute;left:-9999px">with an asterisk</span> are required.</p>
 <div id="err" role="alert" style="display:none;background:#FDECEA;color:#7A1F12;border-radius:12px;padding:12px 16px;font-weight:700"></div>
-<label for="f-name">Your name *<input id="f-name" name="name" type="text" autocomplete="name" required></label>
+<div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label for="f-website">Leave this empty<input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+<input type="hidden" name="ts" id="f-ts" value="">
+<label for="f-name">Your name *<input id="f-name" name="parent_name" type="text" autocomplete="name" required></label>
 <label for="f-email">Email *<input id="f-email" name="email" type="email" autocomplete="email" required></label>
 <label for="f-phone">Phone<input id="f-phone" name="phone" type="tel" autocomplete="tel"></label>
 <fieldset><legend>Best way to reach you *</legend>
@@ -118,17 +118,17 @@ legend{font-weight:700;padding:0 6px}
 <label for="f-age">Child's age *<select id="f-age" name="age" required><option value="">Choose one</option><option>4–6</option><option>7–9</option><option>10–12</option><option>13–15</option><option>16–18</option></select></label>
 <fieldset><legend>Programs you're interested in</legend>
 <div style="display:grid;gap:6px">
-<label class="check"><input type="checkbox" name="program" value="Learn Your Way"> Learn Your Way (tutoring)</label>
-<label class="check"><input type="checkbox" name="program" value="Ready for Life"> Ready for Life (life and safety skills)</label>
-<label class="check"><input type="checkbox" name="program" value="Friends & Fun Club"> Friends &amp; Fun Club (social and recreation)</label>
-<label class="check"><input type="checkbox" name="program" value="Family Compass"> Family Compass (family support)</label>
-<label class="check"><input type="checkbox" name="program" value="Not sure yet"> Not sure yet</label>
+<label class="check"><input type="checkbox" name="program[]" value="Learn Your Way"> Learn Your Way (tutoring)</label>
+<label class="check"><input type="checkbox" name="program[]" value="Ready for Life"> Ready for Life (life and safety skills)</label>
+<label class="check"><input type="checkbox" name="program[]" value="Friends & Fun Club"> Friends &amp; Fun Club (social and recreation)</label>
+<label class="check"><input type="checkbox" name="program[]" value="Family Compass"> Family Compass (family support)</label>
+<label class="check"><input type="checkbox" name="program[]" value="Not sure yet"> Not sure yet</label>
 </div></fieldset>
 <label for="f-about">Anything that helps us support your child<span style="font-weight:400;font-size:16px">Strengths, interests, what's hard, what works</span><textarea id="f-about" name="about" rows="4"></textarea></label>
 <label for="f-acc">Accommodations you need to communicate with us<span style="font-weight:400;font-size:16px">For example an interpreter, large print or plain language</span><input id="f-acc" name="accommodations" type="text"></label>
 <label class="check"><input id="f-consent" type="checkbox" name="consent" required> <span>I agree EmpowerEd may use these details to reply to my inquiry. * See our <a href="privacy.html">Privacy Policy</a>.</span></label>
 <button type="submit" class="btn" style="cursor:pointer;font:inherit;font-weight:700;align-self:flex-start">Send my inquiry</button>
-<p style="margin:0;font-size:15px;color:var(--muted)">Please don't include your child's full name, diagnosis or health details here. We'll ask for what we need, privately, later.</p>
+<p style="margin:0;font-size:15px;color:var(--muted)">Your inquiry goes to info@empoweredcommunityinitiative.com. Please don't include your child's full name, diagnosis or health details here. We'll ask for what we need, privately, later.</p>
 </form>
 </div>
 </div>
@@ -144,26 +144,36 @@ legend{font-weight:700;padding:0 6px}
 </div>
 <div style="flex:1 1 260px">
 <p style="font-weight:700;color:#fff;margin-bottom:6px">Contact</p>
-<address style="font-style:normal">4230 Sherwoodtowne Blvd, Unit 505<br>Mississauga, ON L4Z 2G6<br>Phone: <a style="color:#E6EEF7" href="tel:+16479469541">647-946-9541</a><br>Email: <a style="color:#E6EEF7" href="mailto:info@empoweredcommunityinitiative.com">info@empoweredcommunityinitiative.com</a><br>Hours: [Hours]</address>
+<address style="font-style:normal">4230 Sherwoodtowne Blvd, Unit 505<br>Mississauga, ON L4Z 2G6<br>Phone: <a style="color:#E6EEF7" href="tel:+16479469541">647-946-9541</a><br>Email: <a style="color:#E6EEF7" href="mailto:info@empoweredcommunityinitiative.com">info@empoweredcommunityinitiative.com</a><br>Hours: 10 am – 3 pm</address>
 </div>
 <nav aria-label="Footer" style="flex:1 1 200px;display:flex;flex-direction:column;gap:6px">
-<a href="programs.html" style="color:#E6EEF7">Programs</a><a href="families.html" style="color:#E6EEF7">Family resources</a><a href="careers.html" style="color:#E6EEF7">Careers</a><a href="accessibility.html" style="color:#E6EEF7">Accessibility</a><a href="privacy.html" style="color:#E6EEF7">Privacy Policy</a>
+<a href="programs.html" style="color:#E6EEF7">Programs</a><a href="families.html" style="color:#E6EEF7">Family resources</a><a href="index.html#donate" style="color:#E6EEF7">Donate</a><a href="careers.html" style="color:#E6EEF7">Careers</a><a href="accessibility.html" style="color:#E6EEF7">Accessibility</a><a href="privacy.html" style="color:#E6EEF7">Privacy Policy</a>
 </nav>
 </div>
 <p style="margin:32px 0 0;font-size:15px;color:#C9D6E6">EmpowerEd Community Initiative, a not-for-profit corporation (Canada, no. 1833534-6).</p>
 </div>
 </footer>
 <script>{
-const f=document.getElementById('inq'),t=document.getElementById('thanks'),e=document.getElementById('err');
-f.addEventListener('submit',ev=>{ev.preventDefault();const miss=[];
-if(!f.name.value.trim())miss.push('your name');
-if(!f.email.value.trim()||!f.email.checkValidity())miss.push('a valid email');
+const f=document.getElementById('inq'),t=document.getElementById('thanks'),e=document.getElementById('err'),el=f.elements,btn=f.querySelector('button[type=submit]');
+document.getElementById('f-ts').value=Date.now();
+const showErr=m=>{e.textContent=m;e.style.display='block';e.scrollIntoView({block:'center'});};
+const showThanks=()=>{f.hidden=true;t.hidden=false;t.focus();};
+if(location.search.includes('sent=1'))showThanks();
+if(location.search.includes('error=1'))showErr('Sorry, your message could not be sent. Please email info@empoweredcommunityinitiative.com or call 647-946-9541.');
+f.addEventListener('submit',async ev=>{ev.preventDefault();const miss=[];
+if(!el['parent_name'].value.trim())miss.push('your name');
+if(!el['email'].value.trim()||!el['email'].checkValidity())miss.push('a valid email');
 if(!f.querySelector('input[name=reach]:checked'))miss.push('the best way to reach you');
-if(!f.age.value)miss.push("your child's age");
-if(!f.consent.checked)miss.push('your consent');
-if(miss.length){e.textContent='Please add '+miss.join(', ')+'.';e.style.display='block';e.focus&&e.scrollIntoView({block:'center'});return;}
-e.style.display='none';f.hidden=true;t.hidden=false;t.focus();});
-document.getElementById('again').addEventListener('click',()=>{f.reset();t.hidden=true;f.hidden=false;f.name.focus();});
+if(!el['age'].value)miss.push("your child's age");
+if(!el['consent'].checked)miss.push('your consent');
+if(miss.length){showErr('Please add '+miss.join(', ')+'.');return;}
+e.style.display='none';btn.disabled=true;btn.textContent='Sending…';
+try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}});
+const d=await r.json().catch(()=>({ok:false}));
+if(r.ok&&d.ok){showThanks();}else{showErr(d.message||'Sorry, your message could not be sent. Please email info@empoweredcommunityinitiative.com or call 647-946-9541.');}}
+catch(x){showErr('Sorry, your message could not be sent. Please email info@empoweredcommunityinitiative.com or call 647-946-9541.');}
+finally{btn.disabled=false;btn.textContent='Send my inquiry';}});
+document.getElementById('again').addEventListener('click',()=>{f.reset();document.getElementById('f-ts').value=Date.now();t.hidden=true;f.hidden=false;el['parent_name'].focus();});
 }</script>
 </body>
 </html>

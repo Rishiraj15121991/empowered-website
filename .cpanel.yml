@@ -7,5 +7,5 @@ deployment:
     - export DEPLOYPATH=$HOME/public_html/
     - /bin/mkdir -p $DEPLOYPATH
     - /bin/cp -f *.html $DEPLOYPATH
-    - /bin/cp -f robots.txt sitemap.xml .htaccess $DEPLOYPATH
+    - /bin/cp -f send.php robots.txt sitemap.xml .htaccess $DEPLOYPATH
     - /bin/cp -Rf images $DEPLOYPATH
