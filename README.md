@@ -38,7 +38,7 @@ Every push to `main` uploads the site to `public_html` over FTPS.
 ### After either option
 
 - Turn on SSL for the domain in cPanel (Namecheap includes free SSL on its hosting plans). The `.htaccess` file then redirects every visit to HTTPS.
-- Replace the temporary address `https://empowered-website-hazel.vercel.app` in canonical tags, social tags, structured data, `sitemap.xml` and `robots.txt` with the real domain.
+- The site uses `https://empoweredcommunityinitiative.com` in canonical tags, social tags, structured data, `sitemap.xml` and `robots.txt`. Point that domain at the Namecheap hosting.
 
 The repository also stays connected to Vercel, which builds a preview of every push. Disconnect it in Vercel if you no longer need it.
 
