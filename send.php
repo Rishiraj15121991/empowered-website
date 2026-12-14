@@ -51,14 +51,16 @@ $name   = oneLine(field('parent_name', 120));
 $email  = oneLine(field('email', 200));
 $phone  = oneLine(field('phone', 40));
 $reach  = oneLine(field('reach', 20));
-$age    = oneLine(field('age', 10));
+$role   = oneLine(field('role', 60));
+$age    = oneLine(field('age', 20));
 $about  = field('about', 3000);
 $access = oneLine(field('accommodations', 500));
 $consent = field('consent', 10);
 
 $allowedReach = ['Email', 'Phone', 'Text message'];
-$allowedAges = ['4–6', '7–9', '10–12', '13–15', '16–18'];
-$allowedPrograms = ['Learn Your Way', 'Ready for Life', 'Friends & Fun Club', 'Family Compass', 'Not sure yet'];
+$allowedRoles = ['Parent or legal guardian', 'Youth or student', 'School, daycare, or community facility', 'ECEA or community educator', 'Volunteer', 'Other'];
+$allowedAges = ['', '4–6', '7–9', '10–12', '13–15', '16–18', 'Mixed ages'];
+$allowedPrograms = ['Protective Life Skills Curriculum', 'ECEA-Led Social-Emotional Learning', 'Youth Empowerment & Emotional Expression', 'Caregiver & Educator Resource Sessions', 'Host a free workshop', 'Not sure yet'];
 
 $programs = [];
 if (isset($_POST['program']) && is_array($_POST['program'])) {
@@ -73,7 +75,8 @@ $missing = [];
 if ($name === '') { $missing[] = 'your name'; }
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) { $missing[] = 'a valid email'; }
 if (!in_array($reach, $allowedReach, true)) { $missing[] = 'the best way to reach you'; }
-if (!in_array($age, $allowedAges, true)) { $missing[] = "your child's age"; }
+if (!in_array($role, $allowedRoles, true)) { $missing[] = 'who you are'; }
+if (!in_array($age, $allowedAges, true)) { $age = ''; }
 if ($consent === '') { $missing[] = 'your consent'; }
 if ($missing) {
     finish(false, 'Please add ' . implode(', ', $missing) . '.', $wantsJson);
@@ -85,13 +88,14 @@ $body = "A new inquiry came in through the EmpowerEd website.\n\n"
     . "Email: $email\n"
     . 'Phone: ' . ($phone !== '' ? $phone : '(not given)') . "\n"
     . "Best way to reach: $reach\n"
-    . "Child's age: $age\n"
+    . "I am a: $role\n"
+    . 'Age range: ' . ($age !== '' ? $age : '(not given)') . "\n"
     . 'Programs of interest: ' . ($programs ? implode(', ', $programs) : '(none selected)') . "\n"
     . 'Accommodations to communicate: ' . ($access !== '' ? $access : '(none)') . "\n\n"
-    . "About their child:\n" . ($about !== '' ? $about : '(nothing added)') . "\n\n"
+    . "Message:\n" . ($about !== '' ? $about : '(nothing added)') . "\n\n"
     . "Consent to be contacted: yes\n"
     . 'Sent: ' . date('Y-m-d H:i T') . "\n\n"
-    . "Reply to this email to answer the family directly.\n";
+    . "Reply to this email to answer them directly.\n";
 
 $encodedSubject = function_exists('mb_encode_mimeheader') ? mb_encode_mimeheader($subject, 'UTF-8') : $subject;
 $headers = [
